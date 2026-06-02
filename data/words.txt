@@ -1,0 +1,5 @@
+APPLE|A fruit
+DOG|A pet animal
+HOUSE|A place to live
+TRAIN|Transport
+CAT|Animal
