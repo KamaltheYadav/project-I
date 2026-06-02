@@ -1,5 +1,15 @@
-APPLE|A fruit
-DOG|A pet animal
-HOUSE|A place to live
-TRAIN|Transport
-CAT|Animal
+APPLE|A fruit that keeps doctor away
+ORANGE|A citrus fruit
+BANANA|Long yellow fruit
+ELEPHANT|Largest land animal
+LAPTOP|Portable computer
+KEYBOARD|Typing device
+PYTHON|A programming language
+NEPAL|Country in Himalayas
+KATHMANDU|Capital city of Nepal
+MOUNTAIN|High natural elevation
+RIVER|Flowing water body
+DESERT|Dry sandy land
+OCEAN|Very large sea
+MOON|Earth's satellite
+SUN|Star of our solar system
